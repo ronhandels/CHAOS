@@ -55,11 +55,11 @@ The checklist and this repository can be referred to by citing by the manuscript
 
 ## Related projects
 
-[placeholder]
+Users who would like to convert their model for deployment to Github may wish to consider the HEpackageR skill for Claude (https://github.com/HealthyUncertainty/HEpackageR). 
 
 ## License
 
-This project is licensed under Creative Commons Attribution 4.0 International (see file README.md). 
+This project is licensed under Creative Commons Attribution 4.0 International (see file license). 
 
 ## Acknowledgment
 
@@ -68,7 +68,7 @@ This project is licensed under Creative Commons Attribution 4.0 International (s
 - Ian Cromwell
 - Talitha Feenstra
 - Jinjing Fu
-- Raymond Henderson
+- Raymond H. Henderson
 - Sam Hirniak
 - Eline Krijkamp
 - Robert Smith
