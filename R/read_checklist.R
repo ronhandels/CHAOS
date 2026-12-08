@@ -3,6 +3,7 @@
 #' Parses the first Markdown table found in a file (by default CHECKLIST.md)
 #' into a plain data frame. Uses only base R so no need to install
 #' packages just to read the checklist.
+#' Developed using R version 4.6.1. 
 #'
 #' Assumes standard GitHub-flavoured Markdown table syntax, e.g.:
 #'
