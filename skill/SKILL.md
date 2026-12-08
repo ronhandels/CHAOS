@@ -39,9 +39,6 @@ Take in all material from the following steps. Do not provide any scores at this
 ### Step 1.1: Read the reference files
 
 1. https://github.com/ronhandels/CHAOS/blob/main/checklist/CHECKLIST.md — Import in full this CHAOS checklist consisting of 10 items with mostly 4 scoring categories.
-2. https://github.com/ronhandels/CHAOS/blob/main/docs/manuscript.pdf — Read the manuscript describing the background, rationale, development, item explanations and validation of the checklist. Focus on the first part of the results providing detail to each checklist item. 
-
-**Note**: The checklist is a living document and may change over time compared to the checklist and description provided in the manuscript. Prefer the current `CHECKLIST.md` rubric over any possible contradicting information provided in the manuscript. 
 
 ### Step 1.2: Read the open-source model files
 
