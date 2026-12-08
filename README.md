@@ -9,8 +9,9 @@ Detailed information on its background and applications:
 
 ## Repository overview
 
-- CHECKLIST.md : This file contains the checklist including rubric rating details. 
 - scripts/R/ : This folder contains a script to read the checklist and create ratings. 
+- checklist/ : This folder contains the checklist including rubric rating details.
+- skill/ : This folder contains a skill supporting AI-based rubric ratings (please be aware this is experimental).  
 
 ## Installation guidance
 
